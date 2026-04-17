@@ -1,0 +1,29 @@
+backend:
+  name: git-gateway
+  branch: main # Branch to update
+
+media_folder: "images/uploads"
+public_folder: "images/uploads"
+
+collections:
+  - name: "portfolio"
+    label: "Quản lý Dự án"
+    files:
+      - label: "Danh sách dự án"
+        name: "projects"
+        file: "data/projects.json"
+        description: "Quản lý danh sách các dự án xuất hiện trên trang chủ."
+        fields:
+          - name: "items"
+            label: "Dự án"
+            widget: "list"
+            fields:
+              - {label: "Tên dự án", name: "title", widget: "string"}
+              - {label: "Danh mục lọc (VD: wedding, event, vfx, ads)", name: "category", widget: "string"}
+              - {label: "Thể loại phụ đề (VD: VFX | Compositing)", name: "type", widget: "string"}
+              - {label: "Ảnh đại diện", name: "thumbnail", widget: "image", required: false}
+              - {label: "ID Video Youtube", name: "videoId", widget: "string", required: false, hint: "Mã code sau v= của link Youtube"}
+              - {label: "Link trang chi tiết (nếu có)", name: "link", widget: "string", required: false, hint: "VD: project-detail.html"}
+              - {label: "Đây là dự án hiệu ứng vuốt chạm (VFX Slider)?", name: "isVFX", widget: "boolean", default: false}
+              - {label: "Ảnh Gốc - Raw (Cho VFX Slider)", name: "vfxBefore", widget: "image", required: false}
+              - {label: "Ảnh Hoàn thiện - Final (Cho VFX Slider)", name: "vfxAfter", widget: "image", required: false}

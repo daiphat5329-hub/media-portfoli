@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "title": "Cyberpunk City Night",
+      "category": "ads",
+      "type": "3D Ads | Color Grading",
+      "thumbnail": "images/uploads/thumb_1_1776434521367.png",
+      "videoId": "dQw4w9WgXcQ",
+      "isVFX": false
+    },
+    {
+      "title": "Sơn Tùng M-TP Tour",
+      "category": "event",
+      "type": "Event | Highlight",
+      "thumbnail": "images/uploads/thumb_2_1776434545106.png",
+      "videoId": "dQw4w9WgXcQ",
+      "isVFX": false
+    },
+    {
+      "title": "Pre-Wedding Cinematic",
+      "category": "wedding",
+      "type": "Wedding | Storytelling",
+      "thumbnail": "images/uploads/thumb_3_1776434594094.png",
+      "videoId": "dQw4w9WgXcQ",
+      "isVFX": false
+    },
+    {
+      "title": "Cyberpunk City VFX",
+      "category": "vfx",
+      "type": "VFX | Compositing",
+      "isVFX": true,
+      "vfxBefore": "images/uploads/vfx_before_1776435381710.png",
+      "vfxAfter": "images/uploads/vfx_after_1776435698650.png",
+      "link": "project-detail.html"
+    }
+  ]
+}

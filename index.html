@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Portfolio | Media Production</title>
+    <meta name="description" content="Portfolio chuyên quay và dựng video với phong cách chuyên nghiệp.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Netlify Identity Widget để đăng nhập vào trang Admin -->
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">MEDIA<span>PRO</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Trang chủ</a></li>
+            <li><a href="#about">Giới thiệu</a></li>
+            <li><a href="#portfolio">Dự án</a></li>
+            <li><a href="#clients">Khách hàng</a></li>
+            <li><a href="#contact">Liên hệ</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-bg" style="background-image: url('images/uploads/hero_bg_1776434369597.png')"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="glitch" data-text="KỂ CÂU CHUYỆN CỦA BẠN">KỂ CÂU CHUYỆN CỦA BẠN</h1>
+            <p>Chuyên gia Quay phim & Dựng video chuyên nghiệp</p>
+            <a href="#portfolio" class="btn primary-btn">Xem Dự Án</a>
+        </div>
+    </header>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Giới thiệu</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Chào bạn, mình là một nhà làm phim tự do với đam mê ghi lại những khoảnh khắc đẹp nhất. Mình chuyên về các lĩnh vực video âm nhạc, phim doanh nghiệp, sự kiện và kỹ xảo hình ảnh.</p>
+                    <p>Sự kết hợp giữa kỹ thuật quay phim hiện đại và kỹ năng dựng video chuyên sâu giúp mình mang đến những sản phẩm chất lượng cao, đậm chất điện ảnh.</p>
+                </div>
+                <div class="skills">
+                    <div class="skill-tag">Quay phim (Cinematography)</div>
+                    <div class="skill-tag">Dựng phim (Video Editing)</div>
+                    <div class="skill-tag">Chỉnh màu (Color Grading)</div>
+                    <div class="skill-tag">Hiệu ứng (VFX)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Dự án Nổi bật</h2>
+            
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">Tất cả</button>
+                <button class="filter-btn" data-filter="wedding">Wedding</button>
+                <button class="filter-btn" data-filter="event">Event</button>
+                <button class="filter-btn" data-filter="ads">3D Ads & TVC</button>
+                <button class="filter-btn" data-filter="vfx">VFX</button>
+            </div>
+
+            <div class="portfolio-grid" id="portfolio-grid">
+                <!-- Các dự án sẽ được tải tự động từ file data/projects.json bằng Javascript -->
+            </div>
+        </div>
+    </section>
+
+    <section id="clients" class="clients">
+        <div class="container">
+            <h2 class="section-title">Khách hàng hợp tác</h2>
+            <p class="clients-desc">Những thương hiệu đã tin tưởng và đồng hành cùng mình</p>
+            <div class="clients-grid">
+                <div class="client-logo">Brand A</div>
+                <div class="client-logo">Company B</div>
+                <div class="client-logo">Studio C</div>
+                <div class="client-logo">Agency D</div>
+                <div class="client-logo">Creative E</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Sẵn sàng hợp tác?</h2>
+            <p>Hãy để lại lời nhắn và mình sẽ liên hệ lại sớm nhất.</p>
+            <form id="contactForm">
+                <input type="text" placeholder="Tên của bạn" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Ý tưởng dự án của bạn..." rows="5" required></textarea>
+                <button type="submit" class="btn primary-btn">Gửi Tin Nhắn</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 MediaPro. All rights reserved.</p>
+    </footer>
+
+    <!-- Video Modal -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="video-container">
+                <iframe id="youtubePlayer" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+      // Xử lý đăng nhập từ Netlify Identity
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on("init", user => {
+          if (!user) {
+            window.netlifyIdentity.on("login", () => {
+              document.location.href = "/admin/";
+            });
+          }
+        });
+      }
+    </script>
+</body>
+</html>
